@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Komarthi Dileep Kumar | Portfolio</title>
+  <meta name="description" content="Portfolio of Komarthi Dileep Kumar — Web Developer, Web Designer, and Video Editor from Andhra Pradesh, India. Transforming ideas into modern digital experiences." />
+  <meta name="author" content="Komarthi Dileep Kumar" />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Fonts: Inter (fallbacks included) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/Portfolio01/css/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Go to top">KD.</a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="section hero">
+    <!-- Soft particle canvas background -->
+    <canvas id="heroParticles" aria-hidden="true"></canvas>
+
+    <div class="container hero-content">
+      <div class="badge">Portfolio</div>
+      <h1 class="hero-title">Komarthi Dileep Kumar</h1>
+      <p class="hero-subtitle">Web Developer | AI Projects Builder | Computer Science Student</p>
+      <p class="hero-tagline">Transforming ideas into modern digital experiences.</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Hire Me</a>
+      </div>
+    </div>
+
+    <!-- Gradient overlay -->
+    <div class="gradient-orb orb-1" aria-hidden="true"></div>
+    <div class="gradient-orb orb-2" aria-hidden="true"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>About</h2>
+        <p>Professional profile and skills</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal-up">
+          <div class="about-avatar">
+            <div class="avatar-ring">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="agr" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00bfff"/><stop offset="100%" stop-color="#007bff"/></linearGradient></defs><circle cx="60" cy="60" r="56" fill="none" stroke="url(#agr)" stroke-width="2" opacity="0.6"/></svg>
+            </div>
+            <img src="/Portfolio01/assets/profile/dileep-profile.jpg" alt="Komarthi Dileep Kumar" class="avatar-image" />
+          </div>
+          <h3 class="about-name">Komarthi Dileep Kumar</h3>
+          <div class="chips">
+            <span class="chip">Web Developer</span>
+            <span class="chip">AI Projects Builder</span>
+            <span class="chip">Computer Science Student</span>
+          </div>
+          <p class="about-summary">
+            I build clean, scalable, and user-focused web applications and AI-powered tools. Recent work includes an AI Resume Builder with Email Assistant and an E‑Commerce platform.
+          </p>
+          <ul class="about-meta">
+            <li><span>📍</span> Anakapalli, Andhra Pradesh</li>
+            <li><span>📧</span> <a href="mailto:dileepkomarthi@gmail.com">dileepkomarthi@gmail.com</a></li>
+            <li><span>📱</span> <a href="tel:+916300548467">+91 6300548467</a></li>
+          </ul>
+          <!-- Resume download temporarily disabled - file needs to be added to repository -->
+          <!-- <div class="about-actions">
+            <a href="./DileepKumarResume.1.1.pdf" download class="btn btn-primary btn-shine" aria-label="Download Resume">Download Resume</a>
+          </div> -->
+          <div class="stats-grid">
+            <div class="stat"><div class="num">10+</div><div class="lbl">Projects</div></div>
+            <div class="stat"><div class="num">3</div><div class="lbl">Certifications</div></div>
+            <div class="stat"><div class="num">9.0</div><div class="lbl">CGPA</div></div>
+          </div>
+        </div>
+
+        <div class="skills reveal-up">
+          <div class="skill-card">
+            <div class="icon">H</div>
+            <div class="skill-title">HTML</div>
+            <div class="skill-meta"><span class="level-badge level-adv">Advanced</span></div>
+            <p class="skill-desc">Semantic markup, accessibility, SEO.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">C</div>
+            <div class="skill-title">CSS</div>
+            <div class="skill-meta"><span class="level-badge level-adv">Advanced</span></div>
+            <p class="skill-desc">Responsive layouts, animations, modern UI.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">JS</div>
+            <div class="skill-title">JavaScript</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Interactive UI, DOM, basic tooling.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">Py</div>
+            <div class="skill-title">Python</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Scripting, web apps, data tasks.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">J</div>
+            <div class="skill-title">Java</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Core concepts, OOP, basic apps.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">PHP</div>
+            <div class="skill-title">PHP</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Server-side basics, forms, CRUD.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">SQL</div>
+            <div class="skill-title">SQL / MySQL</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Queries, schema design, joins.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">C</div>
+            <div class="skill-title">C</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Procedural programming, pointers.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">Git</div>
+            <div class="skill-title">Git & GitHub</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Version control, branching, PRs.</p>
+          </div>
+          <div class="skill-card">
+            <div class="icon">VS</div>
+            <div class="skill-title">VS Code & Postman</div>
+            <div class="skill-meta"><span class="level-badge level-int">Intermediate</span></div>
+            <p class="skill-desc">Tooling, debugging, API testing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Projects</h2>
+        <p>Selected work and experiments</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <article class="project-card reveal-up">
+          <div class="thumb">
+            <img src="/Portfolio01/assets/projects/ai-resume-builder.jpg" alt="AI Resume Builder & Email Assistant project screenshot" />
+          </div>
+          <div class="content">
+            <h3>AI Resume Builder & Email Assistant</h3>
+            <p>Multifunctional web app that auto-generates resumes and drafts professional emails. Includes role-specific interview question generation.</p>
+            <div class="tags">
+              <span>Python</span><span>Flask</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <a href="https://dileep214.github.io/AI-Generator/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Project</a>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card reveal-up">
+          <div class="thumb">
+            <img src="/Portfolio01/assets/projects/ecommerce-website.png" alt="E-Commerce Website project screenshot" />
+          </div>
+          <div class="content">
+            <h3>E-Commerce Website</h3>
+            <p>Shopping platform with product listings, cart management, user authentication, and order tracking.</p>
+            <div class="tags">
+              <span>PHP</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-secondary">View Project</a>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card reveal-up">
+          <div class="thumb">
+            <img src="/Portfolio01/assets/projects/personal-portfolio.jpg" alt="Personal Portfolio Website screenshot" />
+          </div>
+          <div class="content">
+            <h3>Personal Portfolio Website</h3>
+            <p>Responsive, professional portfolio with smooth animations, mobile optimization, and a clean gradient interface to showcase projects and certifications.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="https://dileep214.github.io/MNconstructions" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Project</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Education</h2>
+        <p>Academic background</p>
+      </div>
+      <div class="edu-timeline">
+        <article class="edu-item reveal-up">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <h3>B.Sc. Computer Science</h3>
+              <span class="edu-badge">2023 – Present</span>
+            </div>
+            <p class="edu-meta">SPACES Degree College, Payakaraopeta, AP</p>
+            <ul class="edu-highlights">
+              <li>CGPA: 9.0</li>
+              <li>Expected Graduation: May 2026</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="edu-item reveal-up">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <h3>Intermediate (MPC)</h3>
+              <span class="edu-badge">2021 – 2023</span>
+            </div>
+            <p class="edu-meta">Karthikeya Junior College, Payakaraopeta, AP</p>
+            <ul class="edu-highlights">
+              <li>Percentage: 70%</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="edu-item reveal-up">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <h3>SSC (10th)</h3>
+              <span class="edu-badge">2020 – 2021</span>
+            </div>
+            <p class="edu-meta">ZPHS High School, Godicherla, AP</p>
+            <ul class="edu-highlights">
+              <li>GPA: 8.3</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Certifications</h2>
+        <p>Verified credentials and ongoing learning</p>
+      </div>
+      <div class="certs-grid">
+        <article class="cert-card reveal-up">
+          <div class="cert-thumb">
+            <img src="/Portfolio01/assets/certifications/python-certificate.jpg" alt="Python Programming Certificate" />
+          </div>
+          <div class="cert-header">
+            <h3 class="cert-title">Python Programming</h3>
+            <span class="cert-badge">2025</span>
+          </div>
+          <div class="cert-issuer">Scalar Topics</div>
+          <div class="cert-meta">
+            <span>Credential ID: —</span>
+            <span>Level: Intermediate</span>
+          </div>
+          <div class="cert-actions">
+            <button class="btn btn-secondary" onclick="openCertificateModal('/Portfolio01/assets/certifications/python-certificate.jpg', 'Python Programming Certificate')" aria-label="View Python Programming certificate">View</button>
+          </div>
+        </article>
+
+        <article class="cert-card reveal-up">
+          <div class="cert-thumb">
+            <img src="/Portfolio01/assets/certifications/java-certificate.jpg" alt="Core Java Certificate" />
+          </div>
+          <div class="cert-header">
+            <h3 class="cert-title">Core Java</h3>
+            <span class="cert-badge">2025</span>
+          </div>
+          <div class="cert-issuer">Aajhub &amp; Sapienz Recruit</div>
+          <div class="cert-meta">
+            <span>Credential ID: —</span>
+            <span>Level: Intermediate</span>
+          </div>
+          <div class="cert-actions">
+            <button class="btn btn-secondary" onclick="openCertificateModal('/Portfolio01/assets/certifications/java-certificate.jpg', 'Core Java Certificate')" aria-label="View Core Java certificate">View</button>
+          </div>
+        </article>
+
+        <article class="cert-card reveal-up">
+          <div class="cert-thumb">
+            <img src="/Portfolio01/assets/certifications/fullstack-certificate.jpg" alt="Full Stack Web Development Certificate" />
+          </div>
+          <div class="cert-header">
+            <h3 class="cert-title">Full Stack Web Development</h3>
+            <span class="cert-badge">2025</span>
+          </div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-meta">
+            <span>Credential ID: —</span>
+            <span>Level: Intermediate</span>
+          </div>
+          <div class="cert-actions">
+            <button class="btn btn-secondary" onclick="openCertificateModal('/Portfolio01/assets/certifications/fullstack-certificate.jpg', 'Full Stack Web Development Certificate')" aria-label="View Full Stack Web Development certificate">View</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internships Section - Commented out until images are added -->
+  <!-- 
+  <section id="internships" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Internships</h2>
+        <p>Hands-on professional experience</p>
+      </div>
+      <div class="certs-grid">
+        <article class="cert-card reveal-up">
+          <div class="cert-thumb">
+            <img src="/Portfolio01/assets/certifications/cybersecurity-internship.jpg" alt="Cyber Security Internship Certificate" />
+          </div>
+          <div class="cert-header">
+            <h3 class="cert-title">Cyber Security Intern</h3>
+            <span class="cert-badge">—</span>
+          </div>
+          <div class="cert-issuer">Skill Medha</div>
+          <div class="cert-meta">
+            <span>Focus: Pen-testing basics</span>
+            <span>Network security</span>
+            <span>Vulnerability detection</span>
+          </div>
+          <div class="cert-actions">
+            <a class="btn btn-secondary" href="#" aria-label="View Cyber Security internship details" onclick="openInfoModal('Cyber Security Internship — Skill Medha', '<p>During this internship at Skill Medha, I gained hands-on experience in key areas of cybersecurity. I learned how to identify, analyze, and mitigate vulnerabilities in real-world systems. My focus included penetration testing basics, network security, and vulnerability detection.</p><p>I worked on simulated attacks and security audits to understand how organizations protect their data and infrastructure. This internship helped me strengthen my problem-solving mindset and awareness of digital threats.</p><h4>Key Learnings:</h4><ul><li>Fundamentals of ethical hacking and system security</li><li>Tools for penetration testing and vulnerability scanning</li><li>Basics of securing network architectures</li><li>Reporting and documenting security issues effectively</li></ul>')">Details</a>
+          </div>
+        </article>
+
+        <article class="cert-card reveal-up">
+          <div class="cert-thumb">
+            <img src="/Portfolio01/assets/certifications/employability-skills-internship.jpg" alt="Employability Skills Internship Certificate" />
+          </div>
+          <div class="cert-header">
+            <h3 class="cert-title">Employability Skills Intern</h3>
+            <span class="cert-badge">—</span>
+          </div>
+          <div class="cert-issuer">Skill Medha</div>
+          <div class="cert-meta">
+            <span>Professional communication</span>
+            <span>Teamwork</span>
+            <span>Project collaboration</span>
+          </div>
+          <div class="cert-actions">
+            <a class="btn btn-secondary" href="#" aria-label="View Employability Skills internship details" onclick="openInfoModal('Employability Skills Internship – Details', '<p>At Skill Medha, this internship focused on enhancing my professional communication, teamwork, and collaboration abilities. I participated in interactive workshops and group tasks designed to simulate real workplace scenarios. The program helped me develop stronger leadership, coordination, and adaptability skills.</p><h4>Key Learnings:</h4><ul><li>Effective verbal and written communication in teams</li><li>Professional behavior and work ethics</li><li>Managing tasks in collaborative environments</li><li>Problem-solving through group discussions and feedback</li></ul>')">Details</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- Info Modal -->
+  <div id="infoModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeInfoModal()">&times;</span>
+      <h3 id="infoModalTitle"></h3>
+      <div id="infoModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Services</h2>
+        <p>What I can help you with</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Web Design & Dev -->
+        <div class="service-card reveal-up">
+          <div class="icon" aria-hidden="true">
+            <!-- Inline SVG: browser window -->
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <path d="M3 8h18"/>
+              <circle cx="7" cy="6" r=".75"/>
+              <circle cx="10" cy="6" r=".75"/>
+            </svg>
+          </div>
+          <h3>Website Design & Development</h3>
+          <p>Responsive, fast, and maintainable websites built with clean, modern code.</p>
+        </div>
+
+        <!-- Service 2: Video Editing -->
+        <div class="service-card reveal-up">
+          <div class="icon" aria-hidden="true">
+            <!-- Inline SVG: clapperboard -->
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8Z"/>
+              <path d="M21 11 3 11 5.5 4.5a2 2 0 0 1 2.3-1.2l10.7 3a2 2 0 0 1 1.5 2.4L21 11Z"/>
+            </svg>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Clean storytelling and motion that elevates your brand and message.</p>
+        </div>
+
+        <!-- Service 3: UI/UX Design -->
+        <div class="service-card ui-ux-service-card reveal-up">
+          <div class="icon" aria-hidden="true">
+            <!-- Inline SVG: pen tool -->
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19l7-7-5-5-7 7v5h5Z"/>
+              <path d="M16 3l5 5"/>
+              <circle cx="10.5" cy="13.5" r="1.5"/>
+            </svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Interfaces that balance aesthetics, clarity, and usability.</p>
+        </div>
+
+        <!-- Service 4: AI Tools Integration (optional) -->
+        <div class="service-card ai-tools-card reveal-up">
+          <div class="icon" aria-hidden="true">
+            <!-- Inline SVG: circuit cpu -->
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="8" y="8" width="8" height="8" rx="2"/>
+              <path d="M3 10h2M3 14h2M19 10h2M19 14h2M10 3v2M14 3v2M10 19v2M14 19v2"/>
+            </svg>
+          </div>
+          <h3>AI Tools Integration</h3>
+          <p>Exploring smart enhancements to workflows and experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-pad">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <h2>Contact</h2>
+        <p>Let’s build something modern</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <form class="contact-form reveal-up" action="https://api.web3forms.com/submit" method="POST" novalidate id="contactForm">
+          <input type="hidden" name="access_key" value="e54faf4c-3996-48bc-b0b2-d7df3cee4717" />
+          <input type="hidden" name="subject" value="New message from Portfolio Contact Form" />
+          <input type="hidden" name="from_name" value="Komarthi Dileep Kumar Portfolio" />
+          <input type="hidden" name="replyto" value="email" />
+          <input type="hidden" name="to" value="dileepkomarthi@gmail.com" />
+          <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-glow">Send Message</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Direct Details -->
+        <div class="contact-details reveal-up">
+          <ul class="details">
+            <li>
+              <span class="dt-icon" aria-hidden="true">📧</span>
+              <a href="mailto:dileepkomarthi@gmail.com">dileepkomarthi@gmail.com</a>
+            </li>
+            <li>
+              <span class="dt-icon" aria-hidden="true">📞</span>
+              <a href="tel:+916300548467">6300548467</a>
+            </li>
+            <li>
+              <span class="dt-icon" aria-hidden="true">📍</span>
+              <span>Anakapalli, Andhra Pradesh, India</span>
+            </li>
+          </ul>
+
+          <div class="socials">
+            <a class="social" href="https://www.linkedin.com/in/dileep-komarthi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0zM8 8h4.8v2.2h.1c.7-1.2 2.4-2.5 5-2.5 5.3 0 6.3 3.5 6.3 8v8.3h-5V16c0-2-.1-4.6-2.8-4.6-2.8 0-3.2 2.1-3.2 4.5V24H8z"/></svg>
+            </a>
+            <a class="social" href="https://github.com/dileep214" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.4.7-4.1-1.6-4.1-1.6-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.7-.3-5.6-1.4-5.6-6.2 0-1.4.5-2.5 1.2-3.4-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.5 1.3a12 12 0 0 1 6.4 0c2.5-1.6 3.5-1.3 3.5-1.3.6 1.7.2 3 .1 3.3.8.9 1.2 2 1.2 3.4 0 4.8-2.9 5.9-5.6 6.2.4.3.7.9.7 1.8v2.7c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a class="social" href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 9.2A2.8 2.8 0 1 1 9.2 12 2.8 2.8 0 0 1 12 9.2z"/></svg>
+            </a>
+          </div>
+
+          <!-- Static location indicator -->
+          <div class="map-card" aria-hidden="true">
+            <svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="mapg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00bfff"/>
+                  <stop offset="100%" stop-color="#007bff"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="300" height="160" rx="14" fill="url(#mapg)" opacity="0.12"/>
+              <g fill="none" stroke="#2b5bf0" opacity="0.35">
+                <path d="M0 40h300M0 80h300M0 120h300"/>
+                <path d="M60 0v160M120 0v160M180 0v160M240 0v160"/>
+              </g>
+              <g>
+                <path d="M150 70c-10 0-18 8-18 18 0 12 18 28 18 28s18-16 18-28c0-10-8-18-18-18zm0 10a8 8 0 1 1 0 16 8 8 0 0 1 0-16z" fill="#1e90ff"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Komarthi Dileep Kumar | Crafted with passion.</p>
+    </div>
+  </footer>
+
+  <!-- Certificate Modal -->
+  <div id="certificateModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeCertificateModal()">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <img id="modalImage" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/Portfolio01/js/main.js"></script>
+</body>
+</html>
+ 
